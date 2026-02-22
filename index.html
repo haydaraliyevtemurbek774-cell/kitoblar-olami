@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kitoblar Olami</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <h1 class="title">📚 Kitoblar Olami</h1>
+
+    <div class="container">
+      <div class="card">
+        <div class="color-bar"></div>
+        <img src="image/Skrinshot 2026-02-22 184414.png" alt="" />
+        <h3>Mark Zuckerberg</h3>
+        <button onclick="saveBook('Mark Zuckerberg')">Saqlash</button>
+      </div>
+
+      <div class="card">
+        <div class="color-bar"></div>
+        <img src="image/Skrinshot 2026-02-22 202853.png" alt="" />
+        <h3>O'tkan Kunlar</h3>
+        <button onclick="saveBook('O\'tkan Kunlar')">Saqlash</button>
+      </div>
+
+      <div class="card">
+        <div class="color-bar"></div>
+        <img src="image/image.png" alt="" />
+        <h3>Mehrobdan Chayon</h3>
+        <button onclick="saveBook('Mehrobdan Chayon')">Saqlash</button>
+      </div>
+
+      <div class="card">
+        <div class="color-bar"></div>
+        <img src="image/Skrinshot 2026-02-22 203308.png" alt="" />
+        <h3>Alpomish</h3>
+        <button onclick="saveBook('Alpomish')">Saqlash</button>
+      </div>
+
+      <div class="card">
+        <div class="color-bar"></div>
+        <img src="image/Skrinshot 2026-02-22 203425.png" alt="" />
+        <h3>Temur Tuzuklari</h3>
+        <button onclick="saveBook('Temur Tuzuklari')">Saqlash</button>
+      </div>
+
+      <div class="card">
+        <div class="color-bar"></div>
+        <img src="image/Skrinshot 2026-02-22 203551.png" alt="" />
+        <h3>Kecha va Kunduz</h3>
+        <button onclick="saveBook('Kecha va Kunduz')">Saqlash</button>
+      </div>
+
+      <div class="card">
+        <div class="color-bar"></div>
+        <img src="image/Skrinshot 2026-02-22 203710.png" alt="" />
+        <h3>Sariq Devni Minib</h3>
+        <button onclick="saveBook('Sariq Devni Minib')">Saqlash</button>
+      </div>
+
+      <div class="card">
+        <div class="color-bar"></div>
+        <img src="image/Skrinshot 2026-02-22 203918.png" alt="" />
+        <h3>Ikki Eshik Orasi</h3>
+        <button onclick="saveBook('Ikki Eshik Orasi')">Saqlash</button>
+      </div>
+    </div>
+
+    <script>
+      function saveBook(bookName) {
+        let books = JSON.parse(localStorage.getItem("savedBooks")) || [];
+        books.push(bookName);
+        localStorage.setItem("savedBooks", JSON.stringify(books));
+        window.location.href = "saved.html";
+      }
+    </script>
+  </body>
+</html>
